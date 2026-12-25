@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ggulbyeol.github.io/munseosem/sitemap.xml

@@ -1,0 +1,1 @@
+var e=document.querySelector(`#q`);e.addEventListener(`input`,()=>{let t=e.value.toLowerCase().split(/\s+/).filter(Boolean),n=0;document.querySelectorAll(`.group`).forEach(e=>{let r=0;e.querySelectorAll(`li`).forEach(e=>{let n=t.every(t=>e.dataset.k.replace(/\s/g,``).includes(t));e.hidden=!n,n&&r++}),e.hidden=!r,n+=r}),document.querySelector(`#none`).hidden=n>0});
