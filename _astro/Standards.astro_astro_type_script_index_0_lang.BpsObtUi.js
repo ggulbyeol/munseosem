@@ -1,1 +1,0 @@
-var e=document.querySelector(`.stale`);e&&new Date().toISOString().slice(0,10)>e.dataset.review&&(e.hidden=!1,document.querySelector(`.tool`)?.prepend(e));
