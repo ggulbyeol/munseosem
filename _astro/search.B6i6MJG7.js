@@ -1,0 +1,1 @@
+var e=e=>e.toLowerCase().replace(/\s+/g,``);function t(t,n,r){let i=t.toLowerCase().split(/[\s,→>]+/).filter(Boolean);if(!i.length)return 1;let a=e(n),o=a+` `+e(r),s=0;for(let e of i)if(a.startsWith(e))s+=4;else if(a.includes(e))s+=3;else if(o.includes(e))s+=1;else return 0;return s/i.length}export{t};
